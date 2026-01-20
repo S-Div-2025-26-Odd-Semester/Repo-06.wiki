@@ -1,6 +1,6 @@
 # 7.1 MOTOR SIZING CALCULATIONS
 ## X-AXIS MOTOR CALCULATIONS:
-X-Axis Motor Calculations
+### X-Axis Motor Calculations
 
 · Mass Breakdown:
 
@@ -32,7 +32,7 @@ X-Axis Motor Calculations
 470 N-mm), which is more than sufficient for this application.
 
 ## Y-AXIS MOTOR CALCULATIONS:
-Y-Axis Motor Calculations
+### Y-Axis Motor Calculations
 
 . Mass Breakdown: Identical components to X-Axis (excluding pen/spring holder).
 
@@ -47,8 +47,7 @@ Y-Axis Motor Calculations
 motor's capacity.
 
 ## Z-AXIS MOTOR CALCULATIONS:
-
-Z-Axis Motor Calculations
+### Z-Axis Motor Calculations
 
 . Total Mass to be Lifted: 58.08 g = 0.058 kg
 . Total Force (F): 0.058 kg x 9.81 m/s2 = 0.569 N
